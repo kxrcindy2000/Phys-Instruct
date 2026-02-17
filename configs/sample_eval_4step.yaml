@@ -1,0 +1,14 @@
+env:
+  CUDA_VISIBLE_DEVICES: "0"
+args:
+  pkl: ./logs/darcy*
+  pde: darcy
+  init_sigma: 1.5
+  sigma_min: 0.02
+  num_steps: 4
+  zeta_pde: 0
+  samples: 1280
+  batch: 64
+  pde_ratio: 0
+  save_mat: ./res/darcy_fourstep.mat
+  save_panel: ./res/darcy_4.png

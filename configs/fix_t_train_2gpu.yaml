@@ -1,0 +1,33 @@
+env:
+  CUDA_VISIBLE_DEVICES: "0,1"
+  NCCL_DEBUG: INFO
+  CUDA_DEVICE_MAX_CONNECTIONS: "1"
+  MASTER_PORT: RANDOM
+log_file: ./logs/nohup.out
+args:
+  dist:
+    standalone: true
+    nproc_per_node: 2
+  outdir: ./logs/darcy_phys_instruct
+  data: ./data/Darcy-merged/
+  arch: ddpmpp
+  batch: 32
+  batch-gpu: 16
+  edm_model: darcy
+  pde: darcy
+  cond: 0
+  tick: 5
+  snap: 10
+  duration: 20
+  num_step: 4
+  lr: 5e-5
+  glr: 5e-5
+  init_sigma: 1.5
+  coupled_t: false
+  fp16: 0
+  lr_warmup_kimg: -1
+  ls: 1.0
+  sgls: 1.0
+  pde_loss_scaling: 5e-3
+  edm_rho: 7
+  edm_sigma_min: 0.02

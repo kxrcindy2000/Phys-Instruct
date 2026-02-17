@@ -1,0 +1,57 @@
+# Ignore patterns for phys-instruct backup
+# Lines matching these patterns will NOT be backed up
+
+# Cache and compiled files
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info
+*.egg
+dist
+build
+.pytest_cache
+
+# Logs and temporary files
+logs
+*.log
+*.tmp
+*.temp
+*.out
+
+# Data and large files
+data
+*.h5
+*.mat
+*.npy
+*.npz
+*.zip
+
+# Model checkpoints (very large)
+pretrained-*
+network-*.pkl
+*.pkl
+
+# IDE and editor settings
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Virtual environments
+venv
+env
+.env
+
+# Git and version control
+.git
+
+# Backup directory itself
+previous
+
+# System files
+.DS_Store
+Thumbs.db

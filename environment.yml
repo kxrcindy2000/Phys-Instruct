@@ -1,0 +1,25 @@
+name: diffPDE310
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - click
+  - tqdm
+  - psutil
+  - pillow
+  - requests
+  - einops
+  - findiff
+  - fsspec
+  - networkx
+  - sympy
+  - pytorch=2.1
+  - torchvision=0.16
+  - torchaudio=2.1
+  - pytorch-cuda=11.8

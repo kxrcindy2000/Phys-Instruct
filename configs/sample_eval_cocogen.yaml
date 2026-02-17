@@ -1,0 +1,15 @@
+env:
+  CUDA_VISIBLE_DEVICES: "0"
+args:
+  pkl: ./logs/darcy*
+  pde: darcy
+  init_sigma: 80
+  sigma_min: 0.02
+  num_steps: 200
+  zeta_pde: 0.03
+  samples: 1280
+  batch: 64
+  pde_ratio: 0.8
+  co_step: 10
+  save_mat: ./res/darcy_cocogen.mat
+  save_panel: ./res/darcy_cocogen.png
